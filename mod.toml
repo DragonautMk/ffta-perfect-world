@@ -1,0 +1,7 @@
+id = "perfect-world"
+api = 2
+name = "Auto Perfect World"
+version = "0.9"
+description = "Beta. Each new region goes by itself to the place on the world map that brings the best treasures"
+changes = ["world_map"]
+source = "https://github.com/DragonautMk/ffta-perfect-world"

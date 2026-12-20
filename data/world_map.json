@@ -1,0 +1,109 @@
+{
+  "schema": "ffta-world-map-1",
+  "regions": {
+    "03": {
+      "name": "Sprohm",
+      "place": 14
+    },
+    "04": {
+      "name": "Muscadet",
+      "place": 13
+    },
+    "05": {
+      "name": "Cadoan",
+      "place": 26
+    },
+    "06": {
+      "name": "Baguba Port",
+      "place": 16
+    },
+    "07": {
+      "name": "Nubswood",
+      "place": 24
+    },
+    "09": {
+      "name": "Kudik Peaks",
+      "place": 11
+    },
+    "10": {
+      "name": "Uladon Bog",
+      "place": 4
+    },
+    "11": {
+      "name": "Jeraw Sands",
+      "place": 5
+    },
+    "12": {
+      "name": "Lutia Pass",
+      "place": 15
+    },
+    "13": {
+      "name": "Koringwood",
+      "place": 27
+    },
+    "14": {
+      "name": "Ulei River",
+      "place": 3
+    },
+    "15": {
+      "name": "Aisenfield",
+      "place": 19
+    },
+    "16": {
+      "name": "Roda Volcano",
+      "place": 25
+    },
+    "17": {
+      "name": "Eluut Sands",
+      "place": 2
+    },
+    "18": {
+      "name": "Nargai Cave",
+      "place": 21
+    },
+    "19": {
+      "name": "Salikawood",
+      "place": 7
+    },
+    "20": {
+      "name": "Delia Dunes",
+      "place": 30
+    },
+    "21": {
+      "name": "Gotor Sands",
+      "place": 1
+    },
+    "22": {
+      "name": "Ozmonfield",
+      "place": 23
+    },
+    "23": {
+      "name": "Deti Plains",
+      "place": 22
+    },
+    "24": {
+      "name": "Siena Gorge",
+      "place": 12
+    },
+    "25": {
+      "name": "Materiwood",
+      "place": 8
+    },
+    "26": {
+      "name": "Tubola Cave",
+      "place": 17
+    },
+    "27": {
+      "name": "Jagd Dorsa",
+      "place": 6
+    },
+    "28": {
+      "name": "Jagd Helje",
+      "place": 10
+    },
+    "29": {
+      "name": "Jagd Ahli",
+      "place": 29
+    }
+  }
+}
