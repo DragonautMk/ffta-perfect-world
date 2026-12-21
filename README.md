@@ -5,8 +5,8 @@ without a guide.
 
 **This is a beta.** If something goes wrong, please open an issue.
 
-**It needs the [FFTA DE-ReBuild](https://github.com/DragonautMk/FFTA-DE-ReBuild/releases) release after 1.3.0**, which is not out yet. 1.3.0 skips it
-and asks for an update of the game.
+**It needs [FFTA DE-ReBuild](https://github.com/DragonautMk/FFTA-DE-ReBuild/releases) 1.4.0 or later.** Older releases skip it and ask
+for an update of the game.
 
 ## What changes
 
